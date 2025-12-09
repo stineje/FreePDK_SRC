@@ -1,0 +1,6 @@
+cUiSetViewStatus {M3_M2_viaB} {layout} {0}
+cUiSetViewStatus {M3_M2_viaB} {logical} {0}
+cUiSetViewStatus {M3_M2_viaB} {abstract.pin} {0}
+cUiSetViewStatus {M3_M2_viaB} {abstract.ext} {0}
+cUiSetViewStatus {M3_M2_viaB} {abstract} {0}
+cUiSetViewStatus {M3_M2_viaB} {abstract.ver} {0}

@@ -1,0 +1,6 @@
+cUiSetViewStatus {M6_M5_via} {layout} {0}
+cUiSetViewStatus {M6_M5_via} {logical} {0}
+cUiSetViewStatus {M6_M5_via} {abstract.pin} {0}
+cUiSetViewStatus {M6_M5_via} {abstract.ext} {0}
+cUiSetViewStatus {M6_M5_via} {abstract} {0}
+cUiSetViewStatus {M6_M5_via} {abstract.ver} {0}
